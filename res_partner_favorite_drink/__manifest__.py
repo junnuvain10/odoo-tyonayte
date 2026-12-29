@@ -5,6 +5,8 @@
     "application": False,
     "installable": True,
     "data": [
+        "security/ir.model.access.csv",
+        "views/favorite_drink.xml",
         "views/res_partner.xml",
     ],
 }
