@@ -4,29 +4,31 @@ Odoo 18 -moduuli, joka lisää kontakteille lempijuoman. Juomia hallitaan omassa
 
 ## Mitä opin
 
-<b>Moduulin tekeminen:</b> Opin laajentamaan Odoon valmista kontaktimallia muuttamatta Odoon omaa koodia. Tein ensin tekstikentän ja muutin sen sitten Many2one-kentäksi, joka viittaa omaan malliin. Uusi malli tarvitsi myös näkymän, valikon ja käyttöoikeudet.
+**Moduulin tekeminen:** Opin laajentamaan Odoon valmista kontaktimallia muuttamatta Odoon omaa koodia. Tein ensin tekstikentän ja muutin sen sitten Many2one-kentäksi, joka viittaa omaan malliin. Uusi malli tarvitsi myös näkymän, valikon ja käyttöoikeudet.
 
-<b>Virheenkäsittely:</b> Moduulin päivitys kaatui, koska XML-tiedoston alussa oli tyhjä rivi. Opin lukemaan virheilmoitusta lopusta alkaen, sillä viimeisillä riveillä näkyivät tiedosto, rivi ja syy.
+**Käyttöoikeudet:** Odoossa uusi malli on oletuksena suljettu kaikilta käyttäjiltä. Siksi moduulissa on tiedosto `security/ir.model.access.csv`, joka antaa sisäisille käyttäjille oikeuden lukea, muokata, luoda ja poistaa juomia. Ilman sitä Favorite drinks -valikko ei näy eikä juomia voi käyttää.
 
-<b>Git:</b> Tein jatkotehtävän omassa haarassaan, jotta main-haara pysyi toimivana.
+**Virheenkäsittely:** Moduulin päivitys kaatui, koska XML-tiedoston alussa oli tyhjä rivi. Opin lukemaan virheilmoitusta lopusta alkaen, sillä viimeisillä riveillä näkyivät tiedosto, rivi ja syy.
+
+**Git:** Tein jatkotehtävän omassa haarassaan, jotta main-haara pysyi toimivana.
 
 ## Kuvat
 
 HUOM! Kuvissa näkyvät tiedot ovat testidataa, eivät oikeita tietoja.
 
-<b>Juomia hallitaan omassa listassaan:</b>
+**Juomia hallitaan omassa listassaan:**
 
 Favorite drinks -lista
 
 ![alt text](images/favorite-drinks-list.png)
 
-<b>Kontaktille valitaan juoma listasta:</b>
+**Kontaktille valitaan juoma listasta:**
 
 Kontaktin lempijuoma
 
 ![alt text](images/contact-favorite-drink.png)
 
-<b>Kentän tyyppi on many2one:</b>
+**Kentän tyyppi on many2one:**
 
 Kentän tiedot debug-tilassa
 
