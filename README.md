@@ -2,6 +2,16 @@
 
 Odoo 18 -moduuli, joka lisää kontakteille lempijuoman. Juomia hallitaan omassa näkymässään (Contacts → Configuration → Favorite drinks) ja kontaktille valitaan juoma listasta.
 
+## Moduulin osat
+
+| Osa | Tehtävä |
+|---|---|
+| `__manifest__.py` | Nimi, versio, riippuvuudet (`depends`) ja ladattavat tiedostot (`data`) |
+| `__init__.py` | Kertoo Pythonille, mitä ladataan |
+| `models/` | Tietomallit ja kentät |
+| `views/` | Näkymät, toiminnot ja valikot |
+| `security/` | Käyttöoikeudet |
+
 ## Mitä opin
 
 **Moduulin tekeminen:** Opin laajentamaan Odoon valmista kontaktimallia muuttamatta Odoon omaa koodia. Tein ensin tekstikentän ja muutin sen sitten Many2one-kentäksi, joka viittaa omaan malliin. Uusi malli tarvitsi myös näkymän, valikon ja käyttöoikeudet.
