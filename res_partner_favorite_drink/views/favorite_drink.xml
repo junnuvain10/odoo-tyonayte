@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_favorite_drink_list" model="ir.ui.view">
+        <field name="name">favorite.drink.list</field>
+        <field name="model">favorite.drink</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="name"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_favorite_drink" model="ir.actions.act_window">
+        <field name="name">Favorite drinks</field>
+        <field name="res_model">favorite.drink</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <menuitem id="menu_favorite_drink"
+              name="Favorite drinks"
+              parent="contacts.res_partner_menu_config"
+              action="action_favorite_drink"/>
+</odoo>
